@@ -238,16 +238,16 @@ net <- data.frame(
 )
 build_routes_from_net_table(net, outlet_count = 1L)
 
-\dontrun{
+\donttest{
 out <- dmsta_flowP_case(series, cells, return_cell_series = TRUE)
 df_case <- extract_df(out, level = "case")
 df_cell1 <- extract_df(out, level = "cell", cell_index = 1)
 }
-\dontrun{
+\donttest{
 lag_vec(1:5, 2)   # 0 0 1 2 3
 lag_vec(1:5, -2)  # 3 4 5 0 0
 }
-\dontrun{
+\donttest{
 # 1) Build cases
 cases <- list(
  STA1_DW = list(

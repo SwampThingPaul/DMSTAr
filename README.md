@@ -7,6 +7,7 @@
 
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
+
 <!-- badges: end -->
 
 DMSTAr is a deterministic hydrology and phosphorous mass-balance engine
@@ -87,7 +88,7 @@ devtools::install_github("SwampThingPaul/DMSTAr")
 Currently `DMSTAr` has been evaluated against published DMSTA results
 from various planning efforts.
 
-All modeling results and source “code” (i.e. macro enable excel
+All modeling results and source “code” (i.e. macro enable ‘Excel’
 workbook) can be found on the Florida Statewide Model Management System
 (SMMS) at https:<!-- breaklink -->//smmsviewer.apps.sfwmd.gov
 

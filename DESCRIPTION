@@ -2,7 +2,7 @@ Package: DMSTAr
 Type: Package
 Title: Dynamic Model for Stormwater Treatment Areas
 Version: 0.1.1
-Date: 2026-07-08
+Date: 2026-07-23
 Authors@R: c(
     person(
         "Paul", "Julian",
@@ -14,7 +14,7 @@ Maintainer: Paul Julian <pjulian@evergladesfoundation.org>
 URL: https://github.com/SwampThingPaul/DMSTAr
 BugReports: https://github.com/SwampThingPaul/DMSTAr/issues
 Description: Performs treatment wetland modeling consistent with the original 
-             Excel spreadsheet and VBA code version of DMSTA2 developed by
+             'Excel' spreadsheet and VBA code version of DMSTA2 developed by
              Dr. Bill Walker <http://wwwalker.net/dmsta/>.
 License: MIT + file LICENSE
 Encoding: UTF-8

@@ -2016,7 +2016,7 @@ dmsta_flow_day_steps <- function(
 #'
 #'
 #' @examples
-#' \dontrun{
+#' \donttest{
 #' # Read data (internal)
 #' data(series)
 #' series <- series[1:370,]; # for example, limit input file

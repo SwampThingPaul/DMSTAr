@@ -20,9 +20,11 @@ knitr::opts_chunk$set(
 
 # DMSTAr <img src="man/figures/DMSTAr_hexish.png" align="right" alt="" width="120" />
 <!-- badges: start -->
+
 [![DOI](https://zenodo.org/badge/1157489208.svg)](https://doi.org/10.5281/zenodo.21037938)
 
 [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
+
 <!-- badges: end -->
 
 DMSTAr is a deterministic hydrology and phosphorous mass-balance engine replicating the VBA code semantics of the original Dynamic Model for Stormwater Treatment Areas (DMSTA). For complete details regarding DMSTA background and development see [DMSTA webpage](http://wwwalker.net/dmsta/) and relevant publications below. 
@@ -64,7 +66,7 @@ devtools::install_github("SwampThingPaul/DMSTAr")
 
 Currently `DMSTAr` has been evaluated against published DMSTA results from various planning efforts.
 
-All modeling results and source "code" (i.e. macro enable excel workbook) can be found on the Florida Statewide Model Management System (SMMS) at https:<!-- breaklink -->//smmsviewer.apps.sfwmd.gov
+All modeling results and source "code" (i.e. macro enable 'Excel' workbook) can be found on the Florida Statewide Model Management System (SMMS) at https:<!-- breaklink -->//smmsviewer.apps.sfwmd.gov
 
 * Restoration Strategies
   * DMSTA Model Version 2c (Version Date: 7/29/2011)

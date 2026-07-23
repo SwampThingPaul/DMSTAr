@@ -41,7 +41,7 @@ a multi-day time series, managing initialization,
 rolling diagnostics, and result aggregation.
 }
 \examples{
-\dontrun{
+\donttest{
 # Read data (internal)
 data(series)
 series <- series[1:370,]; # for example, limit input file

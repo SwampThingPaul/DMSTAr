@@ -83,6 +83,8 @@ C  <- seq(0, 200, by = 10)  # TP concentration (µg/L)
 Chalf <- 50                 # typical DMSTA value
 Fc_dat <- data.frame(C = C,
                      Fc = Fc(C, Chalf))
+
+oldpar <- par(no.readonly = TRUE)
 par(mar=c(2,3,1,1.5),oma = c(2,2,0.5,0.5))
 ylim.val <- c(0,1);by.y <- 0.2;ymaj <- seq(ylim.val[1],ylim.val[2],by.y)
 xlim.val <- c(0,200);by.x <- 50;xmaj <- seq(xlim.val[1],xlim.val[2],by.x)
@@ -94,6 +96,8 @@ abline(h = c(0, 1), lty = 2,lwd=2,col="red")
 mtext(side=3,adj=0.01,expression("Concentration-dependent scale factor " * F[c]))
 mtext(side=1,line=2.5,expression("Water-column TP conc. ("*mu*"g"~"L"^"-1"*")"))
 mtext(side=2,line=2.75,expression(F[c]),cex=1.25)
+
+par(oldpar)
 ```
 
 
@@ -130,7 +134,7 @@ Z3 <- 200   # upper penalty depth
 
 Fz_dat <- data.frame(Z = z,
                      Fz = Fz(z, Z1, Z2, Z3))
-
+oldpar <- par(no.readonly = TRUE)
 par(mar=c(2,3,1,1.5),oma = c(2,2,0.5,0.5))
 ylim.val <- c(0,1);by.y <- 0.2;ymaj <- seq(ylim.val[1],ylim.val[2],by.y)
 xlim.val <- c(0,200);by.x <- 50;xmaj <- seq(xlim.val[1],xlim.val[2],by.x)
@@ -142,7 +146,7 @@ abline(h = c(0, 1), lty = 2,lwd=2,col="red")
 mtext(side=3,adj=0.01,expression("Depth-dependent scale factor " * F[z]))
 mtext(side=1,line=2.5,"Water Depth (cm)")
 mtext(side=2,line=2.75,expression(F[z]),cex=1.25)
-
+par(oldpar)
 # Fz_dat$Fz_EAV <- with(Fz_dat,pmin(1,Z/40)); #DMSTA1 
 # lines(Fz_EAV~Z, Fz_dat,lty=2 ,lwd=2,col="blue")
 ```

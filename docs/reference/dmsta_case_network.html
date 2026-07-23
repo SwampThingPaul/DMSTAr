@@ -344,16 +344,21 @@ load and discharge; ensure <code>fw()</code> is available in your namespace.</p>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 1   STA1_DW outflow    CASE STA1W    1        0</span>
 <span class="r-out co"><span class="r-pr">#&gt;</span> 2     STA1W outflow  OUTLET     1    1        0</span>
 <span class="r-in"><span></span></span>
-<span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
+<span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="va">out</span> <span class="op">&lt;-</span> <span class="fu"><a href="dmsta_flowP_case.html">dmsta_flowP_case</a></span><span class="op">(</span><span class="va">series</span>, <span class="va">cells</span>, return_cell_series <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error in dmsta_flowP_case(series, cells, return_cell_series = TRUE):</span> series missing: Qi, Ci, Rain, Et, Zcontrol</span>
 <span class="r-in"><span><span class="va">df_case</span> <span class="op">&lt;-</span> <span class="fu">extract_df</span><span class="op">(</span><span class="va">out</span>, level <span class="op">=</span> <span class="st">"case"</span><span class="op">)</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'out' not found</span>
 <span class="r-in"><span><span class="va">df_cell1</span> <span class="op">&lt;-</span> <span class="fu">extract_df</span><span class="op">(</span><span class="va">out</span>, level <span class="op">=</span> <span class="st">"cell"</span>, cell_index <span class="op">=</span> <span class="fl">1</span><span class="op">)</span></span></span>
-<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
-<span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'out' not found</span>
+<span class="r-in"><span><span class="co"># }</span></span></span>
+<span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="fu">lag_vec</span><span class="op">(</span><span class="fl">1</span><span class="op">:</span><span class="fl">5</span>, <span class="fl">2</span><span class="op">)</span>   <span class="co"># 0 0 1 2 3</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error in lag_vec(1:5, 2):</span> could not find function "lag_vec"</span>
 <span class="r-in"><span><span class="fu">lag_vec</span><span class="op">(</span><span class="fl">1</span><span class="op">:</span><span class="fl">5</span>, <span class="op">-</span><span class="fl">2</span><span class="op">)</span>  <span class="co"># 3 4 5 0 0</span></span></span>
-<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
-<span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error in lag_vec(1:5, -2):</span> could not find function "lag_vec"</span>
+<span class="r-in"><span><span class="co"># }</span></span></span>
+<span class="r-in"><span><span class="co"># \donttest{</span></span></span>
 <span class="r-in"><span><span class="co"># 1) Build cases</span></span></span>
 <span class="r-in"><span><span class="va">cases</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span></span></span>
 <span class="r-in"><span> STA1_DW <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html" class="external-link">list</a></span><span class="op">(</span></span></span>
@@ -365,6 +370,7 @@ load and discharge; ensure <code>fw()</code> is available in your namespace.</p>
 <span class="r-in"><span>  cells       <span class="op">=</span> <span class="va">STA1W_cell</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'STA1_DW_input' not found</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># 2) Build/parse routes</span></span></span>
 <span class="r-in"><span><span class="va">net</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span></span></span>
@@ -377,6 +383,7 @@ load and discharge; ensure <code>fw()</code> is available in your namespace.</p>
 <span class="r-in"><span>  stringsAsFactors <span class="op">=</span> <span class="cn">FALSE</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
 <span class="r-in"><span><span class="va">routes</span> <span class="op">&lt;-</span> <span class="fu">build_routes_from_net_table</span><span class="op">(</span><span class="va">net_table</span>, outlet_count <span class="op">=</span> <span class="fl">1L</span><span class="op">)</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'net_table' not found</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="co"># 3) Run network</span></span></span>
 <span class="r-in"><span><span class="va">out</span> <span class="op">&lt;-</span> <span class="fu">run_network_of_cases</span><span class="op">(</span></span></span>
@@ -385,10 +392,13 @@ load and discharge; ensure <code>fw()</code> is available in your namespace.</p>
 <span class="r-in"><span>  Nsteps <span class="op">=</span> <span class="fl">4L</span>,</span></span>
 <span class="r-in"><span>  return_cell_series <span class="op">=</span> <span class="cn">TRUE</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'cases' not found</span>
 <span class="r-in"><span></span></span>
 <span class="r-in"><span><span class="va">out</span><span class="op">$</span><span class="va">outlet_summary</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'out' not found</span>
 <span class="r-in"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">out</span><span class="op">$</span><span class="va">ledger</span><span class="op">)</span></span></span>
-<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
+<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'out' not found</span>
+<span class="r-in"><span><span class="co"># }</span></span></span>
 </code></pre></div>
     </div>
   </div>

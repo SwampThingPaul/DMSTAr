@@ -121,6 +121,7 @@ This is often the method to estimate the upper bounds of $k$ from observed annua
  2. DMSTA Model: Conceptually represented as  
  
 ```{r DMSTA plot, echo = FALSE,fig.width = 6.5,fig.height = 7,fig.align="center"}
+oldpar <- par(no.readonly = TRUE)
 par(mar = c(0.5,0.5,0.5,0.5))
 layout(matrix(1:2,1,2),widths = c(0.2,1))
 plot(0:1,0:1,type="n",ann=F,axes=F)
@@ -180,6 +181,7 @@ text(7.0, 1.55, expression(K[3]~S), cex = 0.95, font = 2)
 text(0, 4.4, expression(F[z] == Min(1,~Z/Z[x])),
      adj = c(0, 0.5), cex = 0.95, font = 2)
 
+par(oldpar)
 ```
 
 ```{r, echo=FALSE}
@@ -250,6 +252,7 @@ $$C = \frac{(L + K \cdot C_{0})}{(K + Q)}$$
 $$S = 1000 \cdot \frac{C-C_0}{C1 - C_0}$$ 
 
 ```{r DMSTA plot2, echo = FALSE,out.width = "50%",fig.align="center"}
+oldpar <- par(no.readonly = TRUE)
 par(mar=c(0,0,0,0),oma = c(0.1,0.1,0.1,0.1))
 plot.new()
 plot(0:1,0:1,xlim = c(0, 1), ylim = c(0,1), ann=F,axes=F,type="n")
@@ -273,7 +276,7 @@ a3 <- list(x0 = wc$x1+(wc$x2-wc$x1)/2,y0 = wc$y1,
            x1 = wc$x1+(wc$x2-wc$x1)/2, y1 = wc$y1*0.75)
 with(a3,arrows(x0,y0, x1,y1, length = 0.1, lwd = 1))
 text(a3$x0, a3$y1, "K (C - C0)", cex = 1, font = 2,pos=1,offset = 0.25)
-
+par(oldpar)
 ```
 
 Where, 
